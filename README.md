@@ -1,2 +1,1 @@
-# shreyajadhavv.github.io
-Professional portfolio showcasing my Data Analytics, Data Science, Business Intelligence and Python projects.
+Open index.html in a browser. All images are embedded. Publish index.html to GitHub Pages. LinkedIn and resume links are not yet supplied. The Colab link is assigned to the weather project provisionally; confirm before publishing. Contact details are public when hosted.
